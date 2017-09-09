@@ -1,11 +1,10 @@
 This is a test.
 
 
-[title 2](#title-2)
 
 ## Title 1
 
-
+[title 2](#title-2)
 
 yo 
 yo
